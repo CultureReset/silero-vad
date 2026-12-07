@@ -1,11 +1,19 @@
-> **CultureReset fork of [snakers4/silero-vad](https://github.com/snakers4/silero-vad).** Silero VAD: pre-trained enterprise-grade Voice Activity Detector.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/snakers4/silero-vad).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[snakers4/silero-vad](https://github.com/snakers4/silero-vad)** (default branch `master`). Upstream describes itself as: Silero VAD: pre-trained enterprise-grade Voice Activity Detector.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `867c2aa` (2026-08-24). Upstream `master` now has 32 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/snakers4/silero-vad).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `ee386ba` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
